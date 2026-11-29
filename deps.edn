@@ -6,7 +6,7 @@
         cheshire/cheshire {:mvn/version "5.13.0"}
         org.jline/jline {:mvn/version "3.26.3"
                          :exclusions [org.jline/jline-native]}
-        com.github.clj-easy/graal-build-time {:mvn/version "1.0.5"}}
+        com.github.clj-easy/graal-build-time {:mvn/version "1.0.6"}}
 
  :aliases
  {:run {:main-opts ["-m" "ceeker.core"]}
