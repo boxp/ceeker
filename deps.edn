@@ -4,7 +4,7 @@
         org.clojure/core.async {:mvn/version "1.9.865"}
         org.clojure/tools.cli {:mvn/version "1.4.256"}
         cheshire/cheshire {:mvn/version "6.2.1"}
-        org.jline/jline {:mvn/version "3.30.17"
+        org.jline/jline {:mvn/version "4.7.1"
                          :exclusions [org.jline/jline-native]}
         com.github.clj-easy/graal-build-time {:mvn/version "1.0.6"}}
 
