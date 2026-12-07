@@ -1,10 +1,10 @@
 {:paths ["src" "resources"]
 
  :deps {org.clojure/clojure {:mvn/version "1.12.8"}
-        org.clojure/core.async {:mvn/version "1.7.701"}
-        org.clojure/tools.cli {:mvn/version "1.1.230"}
-        cheshire/cheshire {:mvn/version "5.13.0"}
-        org.jline/jline {:mvn/version "3.26.3"
+        org.clojure/core.async {:mvn/version "1.9.865"}
+        org.clojure/tools.cli {:mvn/version "1.4.256"}
+        cheshire/cheshire {:mvn/version "6.2.1"}
+        org.jline/jline {:mvn/version "3.30.17"
                          :exclusions [org.jline/jline-native]}
         com.github.clj-easy/graal-build-time {:mvn/version "1.0.6"}}
 
@@ -18,7 +18,7 @@
          :main-opts ["-m" "cognitect.test-runner"]
          :exec-fn cognitect.test-runner.api/test}
 
-  :lint {:extra-deps {clj-kondo/clj-kondo {:mvn/version "2024.11.14"}}
+  :lint {:extra-deps {clj-kondo/clj-kondo {:mvn/version "2026.12.01"}}
          :main-opts ["-m" "clj-kondo.main"
                      "--lint" "src" "test"]}
 
